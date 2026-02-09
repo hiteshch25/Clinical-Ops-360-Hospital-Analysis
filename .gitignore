@@ -1,0 +1,28 @@
+# --- Python Basics ---
+# Ignore the virtual environment (this is huge and not needed on GitHub)
+venv/
+env/
+.env
+
+# Ignore compiled python files
+__pycache__/
+*.py[cod]
+
+# --- VS Code Settings ---
+# Ignore your personal editor settings
+.vscode/
+
+# --- Operating System Junk ---
+# Mac and Windows temporary files
+.DS_Store
+Thumbs.db
+
+# --- Optional: Data ---
+# If your CSV file is huge (>100MB), uncomment the line below. 
+# Since yours is small (5000 rows), it is safe to leave it commented out so you can upload it.
+# data/
+
+# --- Power BI ---
+# We WANT to upload the .pbix file, so we do NOT ignore it.
+# However, we ignore lock files that appear when Power BI is open.
+*.lock
